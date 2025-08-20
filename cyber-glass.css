@@ -1,0 +1,85 @@
+/* =====================
+   CYBER GLASS CSS LIBRARY
+   ===================== */
+
+/* 🔹 Variables for easy theming */
+:root {
+  --bg-dark: #0d0d0d;
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --neon-pink: #ff00ff;
+  --neon-cyan: #00ffff;
+  --neon-purple: #9d00ff;
+  --neon-green: #39ff14;
+  --blur: 12px;
+  --radius: 16px;
+  --transition: 0.3s ease;
+  --font-cyber: 'Orbitron', sans-serif; /* or another futuristic font */
+}
+
+/* 🔹 Base styling */
+body {
+  background: var(--bg-dark);
+  color: #fff;
+  font-family: var(--font-cyber);
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔹 Glass container */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  transition: var(--transition);
+}
+
+/* 🔹 Neon text */
+.neon {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 5px var(--neon-cyan),
+               0 0 10px var(--neon-cyan),
+               0 0 20px var(--neon-cyan);
+}
+
+/* 🔹 Neon button */
+.btn-neon {
+  background: transparent;
+  color: var(--neon-pink);
+  border: 2px solid var(--neon-pink);
+  border-radius: var(--radius);
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition);
+  text-shadow: 0 0 5px var(--neon-pink);
+}
+
+.btn-neon:hover {
+  background: var(--neon-pink);
+  color: var(--bg-dark);
+  box-shadow: 0 0 10px var(--neon-pink),
+              0 0 20px var(--neon-pink),
+              0 0 40px var(--neon-pink);
+}
+
+/* 🔹 Card with both themes */
+.card-cyber-glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  color: var(--neon-green);
+  backdrop-filter: blur(var(--blur));
+  box-shadow: 0 0 15px rgba(157, 0, 255, 0.4);
+  transition: var(--transition);
+}
+
+.card-cyber-glass:hover {
+  box-shadow: 0 0 20px var(--neon-purple),
+              0 0 40px var(--neon-purple);
+}
